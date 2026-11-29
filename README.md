@@ -5,7 +5,7 @@ Native Vibe plugin (Agent Plugins 1.0) generated from [everything-claude-code](h
 ## Quick start
 
 ```bash
-git clone <this-repo-url> ecc-vibe
+git clone https://github.com/Sarjador/ecc-vibe ecc-vibe
 cd ecc-vibe
 ./install.sh --with-rules
 ```
