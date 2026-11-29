@@ -62,6 +62,11 @@ Full documentation: [docs/VIBE-PLUGIN.md](https://github.com/affaan-m/everything
 
 The plugin's hooks execute shell commands (the original ECC hook scripts) on matching tool calls. Only install from a source you trust. MCP templates ship with placeholder keys only; add real servers with `vibe mcp add <name> --url ... --api-key-env VAR` and keep secrets in `~/.vibe/.env`.
 
+## Credits
+
+- Original **everything-claude-code** catalog by [Affaan Mustafa](https://x.com/affaanmustafa).
+- Vibe CLI plugin adaptation, hook protocol adapter, and this repository by [Sarjador](https://github.com/Sarjador).
+
 ## License
 
-MIT — © Affaan Mustafa. See [LICENSE](LICENSE).
+MIT — © Affaan Mustafa (original work; the copyright notice in [LICENSE](LICENSE) is retained as the MIT license requires). Vibe CLI port © Sarjador.
