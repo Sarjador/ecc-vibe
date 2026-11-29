@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ecc",
+  "version": "1.9.0",
+  "description": "Everything Claude Code (ECC) for Vibe CLI — agents, skills, slash commands, rules and context presets, converted to native Vibe plugin format.",
+  "author": {
+    "name": "Affaan Mustafa",
+    "url": "https://x.com/affaanmustafa"
+  },
+  "homepage": "https://github.com/affaan-m/everything-claude-code#readme",
+  "repository": "https://github.com/affaan-m/everything-claude-code.git",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "agents",
+    "skills",
+    "hooks",
+    "rules",
+    "vibe",
+    "ecc"
+  ],
+  "extensions": {
+    "ai.mistral.vibe": {
+      "schemaVersion": 1,
+      "displayName": "Everything Claude Code",
+      "toolNamespace": "ecc"
+    }
+  }
+}
